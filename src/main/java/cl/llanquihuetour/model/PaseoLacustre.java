@@ -16,7 +16,7 @@ public class PaseoLacustre extends ServicioTuristico{
 
     @Override
     public String mostrarInformacion() {
-        return "PaseoLacustre{" +
+        return "PaseoLacustre {" +
                 "nombre=" + this.getNombre() +
                 ", duracionHoras=" + this.getDuracionHoras() +
                 ", tipoEmbarcacion='" + tipoEmbarcacion + '\'' +

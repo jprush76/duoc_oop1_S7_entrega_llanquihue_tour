@@ -27,7 +27,7 @@ public class ServicioTuristico {
     }
 
     public String mostrarInformacion() {
-        return "ServicioTuristico{" +
+        return "ServicioTuristico {" +
                 "nombre='" + nombre + '\'' +
                 ", duracionHoras=" + duracionHoras +
                 '}';
