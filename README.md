@@ -49,7 +49,7 @@ git clone https://github.com/jprush76/duoc_oop1_S7_entrega_llanquihue_tour.git
 ---
 
 **Repositorio GitHub:** \[[Enlace al repositorio](https://github.com/jprush76/duoc_oop1_S7_entrega_llanquihue_tour)]
-**Fecha de entrega:** \[23/11/2026]
+**Fecha de entrega:** \[07/12/2026]
 
 ---
 
