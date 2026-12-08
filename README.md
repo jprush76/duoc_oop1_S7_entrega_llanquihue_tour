@@ -1,5 +1,5 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Entrega Formativa Semana 6 – Desarrollo Orientado a Objetos I - 2026-B4
+# 🧠 Entrega Formativa Semana 7 – Desarrollo Orientado a Objetos I - 2026-B4
 
 ## 👤 Autor del proyecto
 - **Nombre completo:** Jaime Andrés Pastrian Yañez
@@ -11,7 +11,7 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto corresponde a la Entrega Formativa Semana 6 de la asignatura *Desarrollo Orientado a Objetos I*. Se trata de una estructura básica de paquetes y clases para la **Agencia de turismo Llanquihue Tour**, desarrollado en Java, cuyo objetivo es modelar algunas entidades representativas de un dominio real, aplicando los principios de encapsulamiento, composición, herencia y polimorfismo.
+Este proyecto corresponde a la Entrega Formativa Semana 7 de la asignatura *Desarrollo Orientado a Objetos I*. Se trata de una estructura básica de paquetes y clases para la **Agencia de turismo Llanquihue Tour**, desarrollado en Java, cuyo objetivo es modelar algunas entidades representativas de un dominio real, aplicando los principios de encapsulamiento, composición, herencia y polimorfismo.
 
 El proyecto fue desarrollado a partir de un caso contextualizado y proponiendo una solución básica estructurada, modular y reutilizable.
 
@@ -36,7 +36,7 @@ El proyecto fue desarrollado a partir de un caso contextualizado y proponiendo u
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/jprush76/duoc_oop1_S6_entrega_llanquihue_tour.git
+git clone https://github.com/jprush76/duoc_oop1_S7_entrega_llanquihue_tour.git
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -48,7 +48,7 @@ git clone https://github.com/jprush76/duoc_oop1_S6_entrega_llanquihue_tour.git
 
 ---
 
-**Repositorio GitHub:** \[[Enlace al repositorio](https://github.com/jprush76/duoc_oop1_S6_entrega_llanquihue_tour)]
+**Repositorio GitHub:** \[[Enlace al repositorio](https://github.com/jprush76/duoc_oop1_S7_entrega_llanquihue_tour)]
 **Fecha de entrega:** \[23/11/2026]
 
 ---
