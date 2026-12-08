@@ -1,4 +1,4 @@
-package llanquihuetour.data;
+package cl.llanquihuetour.data;
 
 import cl.llanquihuetour.model.ExcursionCultural;
 import cl.llanquihuetour.model.PaseoLacustre;

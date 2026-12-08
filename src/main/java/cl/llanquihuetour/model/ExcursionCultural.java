@@ -1,4 +1,4 @@
-package llanquihuetour.model;
+package cl.llanquihuetour.model;
 
 public class ExcursionCultural extends ServicioTuristico{
     private String lugarHistorico;

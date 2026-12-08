@@ -1,4 +1,4 @@
-package llanquihuetour.model;
+package cl.llanquihuetour.model;
 
 public class ServicioTuristico {
     private String nombre;

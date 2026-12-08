@@ -1,4 +1,4 @@
-package llanquihuetour.ui;
+package cl.llanquihuetour.ui;
 
 
 import cl.llanquihuetour.data.GestorServicios;

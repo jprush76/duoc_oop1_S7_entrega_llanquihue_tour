@@ -1,4 +1,4 @@
-package llanquihuetour.model;
+package cl.llanquihuetour.model;
 
 public class RutaGastronomica extends ServicioTuristico{
     private int numeroDeParadas;
