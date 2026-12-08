@@ -17,6 +17,14 @@ El proyecto fue desarrollado a partir de un caso contextualizado y proponiendo u
 
 ---
 
+## 📘 Actualización de esta semana
+Esta semana se modificaron las clases, para sobreescribir el método mostrarInformación() del objeto padre.
+
+También se modificó la clase GestorServicios para que utilizara una sola Lista para almacenar los distintos tipos de servicios turísticos de la empresa.
+
+Por último, en Main, ahora se muestra la información de cada servicio a través del método mostrarInformacion().
+
+---
 ## 🧱 Estructura general del proyecto
 
 ```plaintext
