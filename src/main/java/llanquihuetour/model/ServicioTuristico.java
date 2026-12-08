@@ -6,7 +6,7 @@ public class ServicioTuristico {
 
     public ServicioTuristico(String nombre, int duracionHoras) {
         this.nombre = nombre;
-        this.duracionHoras = duracionHoras;
+        this.setDuracionHoras(duracionHoras);
     }
 
     public String getNombre() {
@@ -24,6 +24,13 @@ public class ServicioTuristico {
         } else {
             this.duracionHoras = duracionHoras;
         }
+    }
+
+    public String mostrarInformacion() {
+        return "ServicioTuristico{" +
+                "nombre='" + nombre + '\'' +
+                ", duracionHoras=" + duracionHoras +
+                '}';
     }
 
     @Override

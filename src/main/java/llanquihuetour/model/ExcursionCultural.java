@@ -16,6 +16,15 @@ public class ExcursionCultural extends ServicioTuristico{
     }
 
     @Override
+    public String mostrarInformacion() {
+        return "ExcursionCultural{" +
+                "nombre=" + this.getNombre() +
+                ", duracionHoras=" + this.getDuracionHoras() +
+                ", lugarHistorico='" + lugarHistorico + '\'' +
+                '}';
+    }
+
+    @Override
     public String toString() {
         return "ExcursionCultural{" +
                 "nombre=" + this.getNombre() +

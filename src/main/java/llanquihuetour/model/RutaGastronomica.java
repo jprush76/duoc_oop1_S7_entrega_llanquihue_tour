@@ -21,6 +21,15 @@ public class RutaGastronomica extends ServicioTuristico{
     }
 
     @Override
+    public String mostrarInformacion() {
+        return "RutaGastronomica{" +
+                "nombre=" + this.getNombre() +
+                ", duracionHoras=" + this.getDuracionHoras() +
+                ", numeroDeParadas=" + numeroDeParadas +
+                '}';
+    }
+
+    @Override
     public String toString() {
         return "RutaGastronomica{" +
                 "nombre=" + this.getNombre() +
